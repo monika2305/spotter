@@ -1,0 +1,10 @@
+train-test.csv
+validation.csv
+validation-predictions-template.csv
+december-chart-inputs.csv
+freight-rate-ml-assessment-1-.pdf
+assessment-readme.md
+__pycache__/
+.venv/
+venv/
+scorer_results/*.log
